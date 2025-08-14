@@ -228,7 +228,7 @@ export AWS_REGION=us-east-1
 
 ```hcl
 module "phi_bucket" {
-  source = "github.com/your-org/terraform-aws-phi-bucket?ref=v1.0.0"
+  source = "git::https://github.com/rohit-sat/terraform-aws-phi-bucket.git?ref=v1.0.0"
 
   bucket_name    = var.bucket_name
   logging_bucket = var.logging_bucket
