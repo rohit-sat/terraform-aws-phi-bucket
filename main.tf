@@ -181,8 +181,7 @@ locals {
     Principal = { AWS = var.trusted_principals }
     Action    = [
       "s3:GetObject",
-      "s3:PutObject",
-      "s3:DeleteObject"
+      "s3:PutObject"
     ]
     Resource = "${aws_s3_bucket.phi_bucket.arn}/*"
   }
